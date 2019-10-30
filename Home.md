@@ -83,7 +83,7 @@ Azure WebApp supports all the existing three websites types
 ### Part 3: Service Details
 <br/>
 
-<img src='https://raw.githubusercontent.com/SauarvD/jazz/develop/misc/wiki/images/azure-details.png'>
+<img src='https://raw.githubusercontent.com/SauarvD/jazz/master/misc/wiki/images/azure-oss.png'>
 
 <br/>
 
